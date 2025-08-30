@@ -1,0 +1,44 @@
+{
+    "name": "taskio/issue",
+    "description": "",
+    "version": "1.0.0",
+    "type": "module",
+    "license": "MIT",
+    "keywords": [
+        "laravel",
+        "artisan",
+        "module",
+        "issues",
+        "clean architecture"
+    ],
+    "autoload": {
+        "psr-4": {
+            "Taskio\\Issue\\": "src/app/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Arash Taghavi",
+            "email": "arash.taghavi69@gmail.com"
+        }
+    ],
+    "require": {
+        "php": "^8.3"
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "homepage": "https://github.com/taskioApp/issue",
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/taskioApp/issue"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Taskio\\Issue\\Providers\\IssueServiceProvider"
+            ]
+        }
+    }
+}
